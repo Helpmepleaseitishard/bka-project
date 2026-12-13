@@ -1,9 +1,9 @@
 import math
 
-def get_hypotenuse(a, b):
-    return math.sqrt(math.pow(a, 2) + math.pow(b, 2))
 def get_area(a, b):
     return a * b
+def get_hypotenuse(a, b):
+    return math.sqrt(math.pow(a, 2) + math.pow(b, 2))
 
 if __name__ == "__main__":
     print("введите a:")
